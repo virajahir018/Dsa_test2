@@ -40,7 +40,6 @@ console.log("2 : ")
 console.log(TopperFinder([21, 5, 8, 20, 23]))
 
 
-
 function SortSquad(arr) {
     for (let i = 0; i < arr.length; i++) {
 
@@ -127,5 +126,4 @@ function MagicSorter(arr) {
     return result;
 }
 console.log("5 : ")
-
 console.log(MagicSorter([5, 2, 8, 7, 3, 4, 1, 6]));
